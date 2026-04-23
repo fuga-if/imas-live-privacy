@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>プライバシーポリシー - ImasLiveDB</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; max-width: 640px; margin: 0 auto; padding: 24px; background: #0d0d0d; color: #e5e5e5; line-height: 1.7; }
+  h1 { font-size: 1.4em; border-bottom: 1px solid #333; padding-bottom: 12px; }
+  h2 { font-size: 1.1em; margin-top: 28px; color: #fff; }
+  p, ul { font-size: 0.95em; color: #ccc; }
+  ul { padding-left: 20px; }
+  a { color: #7aa5ff; }
+  .muted { color: #888; font-size: 0.85em; }
+  nav { margin-top: 40px; padding-top: 20px; border-top: 1px solid #333; font-size: 0.9em; }
+</style>
+</head>
+<body>
+<h1>ImasLiveDB プライバシーポリシー</h1>
+<p class="muted">最終更新日: 2026年4月23日</p>
+
+<h2>1. アプリの概要</h2>
+<p>本アプリ（ImasLiveDB）は、アイドルマスターシリーズのライブ・セットリスト情報を管理・閲覧するための非公式ファンメイドアプリです。株式会社バンダイナムコエンターテインメントをはじめとする権利者とは一切関係ありません。</p>
+
+<h2>2. 収集・保存するデータ</h2>
+<ul>
+<li><strong>端末識別子（UUID）</strong>: Keychain に保存される匿名の識別子です。個人情報と紐付けることはありません。コミュニティ機能のお気に入り・投票・タグ付けの重複防止に利用します。</li>
+<li><strong>アプリ設定</strong>: 表示モード・ブランドフィルタ・検索履歴などの設定は UserDefaults に端末内のみ保存されます。</li>
+<li><strong>マイマーク</strong>: 担当アイドル・参加ライブ・お気に入り・メモなどのユーザーマークは端末内 SQLite に保存されます。</li>
+<li><strong>CloudKit 投稿内容</strong>: コミュニティ機能を利用する場合、Sign in with Apple による認証が必要です。投稿したセットリスト・修正提案などのコンテンツは CloudKit Public Database に保存・公開されます。</li>
+</ul>
+
+<h2>3. 使用する Apple フレームワーク</h2>
+<ul>
+<li><strong>CloudKit</strong>: コミュニティデータの同期・投稿</li>
+<li><strong>MusicKit</strong>: Apple Music からのジャケット画像取得・プレビュー再生</li>
+<li><strong>Speech（音声認識）</strong>: イントロドン機能および音声入力</li>
+<li><strong>Vision</strong>: OCR によるセットリストスキャン読み取り</li>
+</ul>
+
+<h2>4. サードパーティサービス</h2>
+<ul>
+<li><strong>Cloudflare Workers</strong>: アプリの API 通信先として利用しています。端末UUID・投稿内容・投票情報の送受信に利用します。</li>
+<li><strong>Apple Music</strong>: ジャケット画像・プレビュー・フル再生の取得に MusicKit API を利用しています（正式な Apple のサービスです）。フル再生には Apple Music のサブスクリプションが必要です。</li>
+</ul>
+
+<h2>5. データの共有</h2>
+<p>コミュニティ機能で投稿したコンテンツ（セットリスト報告・修正提案・タグ付け・ペンライト色投票など）は CloudKit Public Database および Cloudflare Workers を通じて他のユーザーに公開されます。投稿内容に個人情報を含めないようご注意ください。</p>
+
+<h2>6. ユーザーの権利</h2>
+<p>投稿データの削除を希望される場合は、GitHub Issue にてご連絡ください。対応いたします。端末内のデータはアプリのアンインストールにより削除されます。</p>
+
+<h2>7. 連絡先</h2>
+<p>プライバシーに関するお問い合わせ・データ削除依頼は下記 GitHub Issue からお願いします。</p>
+<p><a href="https://github.com/fuga-if/imas/issues/new">https://github.com/fuga-if/imas/issues/new</a></p>
+
+<nav>
+<a href="index.html">← トップ</a> ・ <a href="terms.html">利用規約</a> ・ <a href="support.html">サポート</a>
+</nav>
+</body>
+</html>
